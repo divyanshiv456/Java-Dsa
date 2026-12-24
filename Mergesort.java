@@ -15,8 +15,8 @@ class Mergesort {
         }
         // kaam
         int mid = st + (en - st) / 2; // (si + en)/2
-        mergesort(arr, st, mid);
-        mergesort(arr, mid + 1, en);
+        mergesort(arr, st, mid); // left
+        mergesort(arr, mid + 1, en); // right
         merge(arr, st, mid, en);
     }
 

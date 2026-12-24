@@ -23,7 +23,7 @@ class Quicksort {
         int pivot = arr[en];
         int i = -1;
 
-        for (int j = 0; j < en; j++) {
+        for (int j = st; j < en; j++) {
             if (arr[j] <= pivot) {
                 i++;
 
